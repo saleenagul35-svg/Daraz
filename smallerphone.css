@@ -1,0 +1,129 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+.main-area {
+    margin: 0px 10px 10px 10px !important;
+}
+/* navbar section */
+
+.navbar {
+    justify-content: center;
+    font-size: 0.6rem !important;
+
+
+}
+
+.second-line {
+    gap: 50px;
+    margin: 10px;
+    padding: 10px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.daraz-logo {
+    display: none;
+}
+
+.form-flx {
+    justify-content: center !important;
+}
+
+.search-area {
+    width: 120px !important;
+    padding: 5px !important;
+    border-radius: 5px;
+}
+
+.search-icon {
+    display: none !important;
+}
+
+.shopping-icon {
+    display: none !important;
+}
+
+.cards-flx {
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 20px;
+}
+
+/* products */
+
+.products-flx {
+    flex-wrap: wrap;
+    gap: 10px;
+   
+}
+
+.products-row1-flx {
+    flex-wrap: wrap;
+    gap: 10px;
+   
+}
+
+.products-row2-flx {
+    flex-wrap: wrap;
+    gap: 10px;
+ 
+}
+
+.product-boxes {
+    width: 150px !important;
+}
+
+
+/* barcode-area */
+
+.barcode-area {
+    display: none !important;
+}
+
+/* section8 */
+.section8-flx {
+    flex-wrap: wrap;
+}
+
+.download {
+    font-size: 0.7rem !important;
+}
+
+.download a {
+
+    font-size: 0.7rem !important;
+}
+
+/* section9 */
+.section9 {
+    flex-direction: column;
+}
+
+/* section10 */
+
+.section10 {
+    flex-wrap: wrap;
+}
+
+.para-flx12 p {
+    font-size: 0.6rem !important;
+}
+
+
+.para-flx34 p {
+    font-size: 0.6rem !important;
+}
+
+.para-flx12,
+.para-flx34 {
+    width: 380px !important;
+}
+
+/* section11 */
+
+.section11 {
+    flex-direction: column;
+    gap: 30px;
+}

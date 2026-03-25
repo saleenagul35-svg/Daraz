@@ -1,0 +1,58 @@
+html,
+body {
+  overflow-x: hidden;
+}
+
+.navbar {
+  justify-content: center;
+  font-size: 0.6rem !important;
+
+
+}
+
+.second-line {
+  gap: 50px;
+  margin: 10px;
+  padding: 10px;
+  justify-content: space-between;
+}
+
+.search-area {
+  width: auto !important;
+}
+
+.cards-flx {
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px;
+}
+
+.products-flx {
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.products-row1-flx {
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.products-row2-flx {
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.barcode-area {
+  display: none !important;
+}
+.section8-flx {
+  flex-wrap: wrap;
+}
+.para-flx12 p {
+  font-size: 0.6rem !important;
+}
+
+
+.para-flx34 p {
+  font-size: 0.6rem !important;
+}

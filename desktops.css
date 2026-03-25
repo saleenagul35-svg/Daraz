@@ -1,0 +1,24 @@
+html,
+body {
+    overflow-x: hidden;
+}
+.search-area {
+max-width: 400px;
+}
+.products-flx{
+    flex-wrap: wrap;
+  gap: 10px;
+}
+.products-row1-flx{
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.products-row2-flx{
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.barcode-area{
+    display: none !important;
+}
